@@ -388,14 +388,14 @@ secrets_filter = true
 This matches history against a set of default regex, and will not save it if we get a match. Defaults include
 
 1. AWS key id
-2. Github pat (old and new)
+2. GitHub PATs (old and new)
 3. Slack oauth tokens (bot, user)
 4. Slack webhooks
 5. Stripe live/test keys
 6. Atuin login command
 7. Cloud environment variable patterns (`AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY`, `AZURE_STORAGE_CLASS_KEY`, `GOOGLE_SERVICE_ACCOUNT_KEY`)
 8. Netlify authentication tokens
-9. Npm pat
+9. npm PATs
 10. Pulumi pat
 
 ### macOS Ctrl-n key shortcuts
